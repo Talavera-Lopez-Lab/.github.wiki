@@ -1,9 +1,9 @@
 # Best Practices for Timestamping Multiomics Data Objects
 
-- *Created by*: Carlos Talavera-López Ph.D
-- *Faculty of Medicine, University of Würzburg*
-- *Created on*: 241024
-- *Last modified*: 241024
+- **Created by**: Carlos Talavera-López Ph.D
+- **Faculty of Medicine, University of Würzburg**
+- **Created on**: 241024
+- **Last modified**: 241024
 
 ## Why do we need to use timestamps?
 
