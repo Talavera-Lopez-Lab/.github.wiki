@@ -87,10 +87,8 @@ import anndata as ad
 import mudata as md
 from datetime import datetime
 
-# Load data
 adata = ad.read_h5ad('raw_data.h5ad')
 
-# Process
 timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
 adata.uns['processing_history'] = []
 adata.uns['processing_history'].append({
@@ -99,6 +97,5 @@ adata.uns['processing_history'].append({
     'parameters': {'min_genes': 200, 'min_cells': 3}
 })
 
-# Save
 adata.write(f'processed_data/filtered_{timestamp}.h5ad')
 ```
